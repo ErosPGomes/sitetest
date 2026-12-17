@@ -7,8 +7,8 @@
   d.classList.add("gate-wait");
   var css = document.createElement("style");
   css.textContent =
-    "html.gate-wait body{visibility:hidden}" +
-    "html.gate-lock body>*:not(#gate){display:none!important}html.gate-lock body{visibility:visible;overflow:hidden}" +
+    "html.gate-wait body{opacity:0!important}" +
+    "html.gate-lock body>*:not(#gate){display:none!important}html.gate-lock body{opacity:1!important;overflow:hidden}" +
     "#gate{position:fixed;inset:0;z-index:2147483647;background:#0d1b3f;color:#fff;display:flex;align-items:center;justify-content:center;padding:32px;font-family:'Instrument Sans',system-ui,sans-serif;text-align:center}" +
     "#gate .bx{max-width:460px}#gate img{height:44px;margin-bottom:34px}#gate h1{font-family:'Archivo',system-ui,sans-serif;font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 14px}" +
     "#gate p{color:rgba(255,255,255,.78);font-size:17px;line-height:1.5;margin:0 0 28px}#gate a{display:inline-flex;gap:10px;align-items:center;background:#d5222c;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px}" +
