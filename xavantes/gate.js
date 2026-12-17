@@ -10,7 +10,7 @@
     "html.gate-wait body{opacity:0!important}" +
     "html.gate-lock body>*:not(#gate){display:none!important}html.gate-lock body{opacity:1!important;overflow:hidden}" +
     "#gate{position:fixed;inset:0;z-index:2147483647;background:#0d1b3f;color:#fff;display:flex;align-items:center;justify-content:center;padding:32px;font-family:'Instrument Sans',system-ui,sans-serif;text-align:center}" +
-    "#gate .bx{max-width:460px}#gate img{height:44px;margin-bottom:34px}#gate h1{font-family:'Archivo',system-ui,sans-serif;font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 14px}" +
+    "#gate .bx{max-width:460px}#gate img{display:block;height:44px;width:auto;margin:0 auto 34px}#gate h1{font-family:'Archivo',system-ui,sans-serif;font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 14px}" +
     "#gate p{color:rgba(255,255,255,.78);font-size:17px;line-height:1.5;margin:0 0 28px}#gate a{display:inline-flex;gap:10px;align-items:center;background:#d5222c;color:#fff;text-decoration:none;font-weight:600;padding:15px 26px;border-radius:999px}" +
     "#gate-badge{position:fixed;left:18px;bottom:18px;z-index:2147483646;background:rgba(13,27,63,.92);color:#fff;font:600 13px/1 'Instrument Sans',system-ui,sans-serif;padding:10px 14px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);letter-spacing:.02em}" +
     "#gate-badge b{color:#ff9aa0;font-variant-numeric:tabular-nums;margin-left:6px}";
